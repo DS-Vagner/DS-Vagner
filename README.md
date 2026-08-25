@@ -1,32 +1,27 @@
 <!--título-->
 <div id="user-content-toc">
   <ul align="center">
-    <summary><h1 style="display: inline-block">Ola mundo, eu sou o Vagner Marques</h1></summary>
+    <summary><h1 style="display: inline-block">Ola mundo <br>Eu sou o Vagner Marques</h1></summary>
 </div>
     
-Estou em transição de carreira para **Dados | Inteligência Artificial | BI**.
+Estou em transição de carreira para a área de **Dados, Inteligência Artificial e BI**.
 
-- 🔄 Vindo de outra área, migrando para tecnologia com foco em **Dados e IA**
-- 🎓 Estudante de Ciência de dados de **Univesp** e Ciência da Computação pela **FAM**
-- 🎓 Formação **Oracle Next Education (ONE)**, em parceria com a **Alura**
-- 🤖 Meu projeto mais recente: o **Agente DuLoko**, um assistente inteligente com arquitetura RAG (Retrieval-Augmented Generation)
-- 🔭 Buscando minha primeira oportunidade na área de dados/IA
+- 🔄 Vindo da área de Engenharia de Missão Crítica para construção de Data Center, estou me preparando para migrar para tecnologia com foco em **Dados e IA**.<br><br>
+- 🎓 Estudo de Ciência de dados na **Univesp** com previsão de formação em 2029;
+- 🎓 Estudo de Ciência da Computação na **FAM**, com previsão de fomação em 2026;
+- 🎓 Participo do programa **Oracle Next Education (ONE)**, que é uma  parceria entre a **Oracle** e a **Alura**
+- 🔭 Estou buscando minha primeira oportunidade na área de dados/IA
 - 🌱 Atualmente aprendendo mais sobre RAG, embeddings, bancos vetoriais e deploy de aplicações de IA
 - 💬 Aberto a conversar sobre oportunidades — me chama no LinkedIn!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vagnermarques-dados/)
 
----
-
-## 📊 Estatísticas do GitHub
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=DS-Vagner&show_icons=true&theme=default)
 
 ---
 
 ## 💼 Portfólio
 
-- 🛍️ [**Agente DuLoko**](https://github.com/DS-Vagner/duloko-agente-ia) — assistente inteligente de atendimento ao cliente com RAG (busca vetorial + LLM), respondendo perguntas com base em documentação real. [Ver funcionando](https://duloko-agente.streamlit.app/)
+- 🛍️ Meu projeto mais recente é um agente de IA com o nome [**Agente DuLoko**](https://github.com/DS-Vagner/duloko-agente-ia) — assistente inteligente de atendimento com arquitetura RAG (Retrieval-Augmented Generation, busca vetorial + LLM), respondendo perguntas com base em documentação real. [Ver funcionando](https://duloko-agente.streamlit.app/)
 
 ---
 
@@ -53,10 +48,6 @@ Estou em transição de carreira para **Dados | Inteligência Artificial | BI**.
 
 
 
-<!--- -- Awesome Banners ----------------------------------------------------------------------------------------------------------------------------------- -->
-
-
-## Awesome Banners [🔝](#--gifs-for-readme--)
 
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/d48893bd-0757-481c-8d7e-ba3e163feae7" /> 
 <img src="https://user-images.githubusercontent.com/74038190/214373791-293fa4f8-9ebd-4de5-9cb5-56033dc3d6ce.jpg" width="200" />
